@@ -1,0 +1,45 @@
+<?php
+	$catg=(isset($_REQUEST['catg']) ? $_REQUEST['catg'] : '');
+	if($catg==null)			
+	{
+	include("home.php");
+	}
+	if($catg=='home')			
+	{
+	include("home.php");
+	}
+	if($catg=='floor-plan')
+	{
+	include('floor-plan.php');
+	}
+	if($catg=='master-plan')
+	{
+	include('master-plan.php');
+	}
+	if($catg=='construction-update')
+	{
+	include('construction-update.php');
+	}
+	if($catg=='specifications')
+	{
+	include('specifications.php');
+	}
+	if($catg=='location-map')
+	{
+	include('location-map.php');
+	}
+	if($catg=='pricelist')
+	{
+	include('pricelist.php');
+	}
+	if($catg=='privacy-policy')
+	{
+	include('privacy-policy.php');
+	}
+	if($catg=='terms-and-condition')
+	{
+	include('terms-and-condition.php');
+	}
+	
+
+?>

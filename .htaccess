@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^home$ index.php?catg=home [NC,QSA]
+RewriteRule ^floor-plan$ index.php?catg=floor-plan [NC,QSA]
+RewriteRule ^master-plan$ index.php?catg=master-plan [NC,QSA]
+RewriteRule ^construction-update$ index.php?catg=construction-update [NC,QSA]
+RewriteRule ^specifications$ index.php?catg=specifications [NC,QSA]
+RewriteRule ^location-map$ index.php?catg=location-map [NC,QSA]
+RewriteRule ^pricelist$ index.php?catg=pricelist [NC,QSA]
+RewriteRule ^privacy-policy$ index.php?catg=privacy-policy [NC,QSA]
+RewriteRule ^terms-and-condition$ index.php?catg=terms-and-condition [NC,QSA]
+RewriteRule ^noida_extension/aspire$ index.php?catg=home [NC,QSA]
